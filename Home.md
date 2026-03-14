@@ -7,12 +7,12 @@ Welcome to the Accounting-Finance-ESL wiki!
 
 **🎯 ONE-STOP SOLUTION: "90% LatAm Accountants FAIL GAAP English. I deliver production-ready datasets + games + localization for $2M training savings."**
 
-## **🏦 WHO THIS IS FOR (Your Exact Audience)**
+## **🏦 WHO THIS IS FOR**
 
 | 🎯 **Target** | 💼 **Role** | 😱 **Pain Point** | ✅ **My Deliverable** |
 |---------------|-------------|-------------------|----------------------|
 | **GAAP Auditors** | SOX 404 | English reports to US | **300+ terms CSV + IPA** |
-| **CFO Colombia** | Board decks | Investor calls | **CEFR B2-C1 + Stress patterns** |
+| **CFO LATAM** | Board decks | Investor calls | **CEFR B2-C1 + Stress patterns** |
 | **AI Companies** | Financial NER | GAAP dataset | **9-column JSONL → LLM-ready** |
 | **Call Centers** | Bancolombia | Banking support | **Regional Spanish variants** |
 | **EdTech** | Duolingo | Accountant courses | **H5P games 1-click import** |
@@ -38,7 +38,7 @@ Welcome to the Accounting-Finance-ESL wiki!
 
 ## **⚠️ MISSION-CRITICAL DIFFERENTIATIONS (Economist Precision)**
 
-liability = PASIVO (accounting) ≠ RESPONSABILIDAD (law)
+liability = PASIVO (accounting) ≠ RESPONSABILIDAD CIVIL (law)
 
 Balance Sheet: What company OWES → pasivo/activo
 
