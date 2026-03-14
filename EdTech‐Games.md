@@ -38,12 +38,19 @@ Badge: "Schwa Master" → +100pts
 
 
 🎯 DIGITAL NATIVES MOTIVATION ENGINE
+
 ✅ COUNTDOWN TIMERS = Dopamine spikes
+
 ✅ LIVES SYSTEM = Failure tolerance  
+
 ✅ PROGRESSIVE LEVELS = Mastery feeling
+
 ✅ SHAREABLE BADGES = Social proof
+
 ✅ POINTS → REDEEMABLE PRIZES = Loyalty
+
 ✅ DAILY STREAKS = Habit formation
+
 ✅ LEADERBOARDS = Competition drive
 
 🏢 CORPORATE TRAINING SCALE (500K Users)
@@ -71,11 +78,17 @@ Badge: "Schwa Master" → +100pts
 
 
 📈 ENGAGEMENT METRICS (Real Corporate Tested)
+
 ✅ 85% completion (vs 30% glossaries)
+
 ✅ 3x retention vs traditional training
+
 ✅ Daily active users: 78% (mobile)
+
 ✅ Badge sharing: 42% → Viral growth
+
 ✅ Corporate drop-off: 8% (vs 65%)
+
 ✅ Certification pass: 92% (gamified path)
 
 💼 CFO APPROVAL PITCH
@@ -83,9 +96,9 @@ Badge: "Schwa Master" → +100pts
 85K accountants × 90sec/day = SOX 404 fluent in 90 days.
 Mobile. Scalable. Measurable. Badges = motivation."
 
+## 📍 Navigation
+[🚀 **Hiring**](/wiki/Hiring-Pitch) | [💰 **Home**](Home) | [🔄 **Pipeline**](Data-Pipeline) | [🎙️ **Phonetics**](Phonetics-Challenges) | **🎮 Games**
 
-📍 Navigation
-[🚀 Hiring](https://www.perplexity.ai/search/Hiring-Pitch) | [💰 Home](https://www.perplexity.ai/search/Home) | [🔄 Pipeline](https://www.perplexity.ai/search/Data-Pipeline) | [🎙️ Phonetics](https://www.perplexity.ai/search/Phonetics-Challenges) | 🎮 Games
-Mobile Gamification | 85% Completion | Corporate Scale | Digital Native
+
 
 
